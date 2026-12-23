@@ -11,6 +11,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Kubernetes-Observability/pulls"><img src="https://img.shields.io/github/issues-pr/ishandutta2007/Awesome-Kubernetes-Observability?style=flat-square" alt="Pull Requests" /></a>
   <img src="https://img.shields.io/badge/Last%20Updated-March%202026-blue?style=flat-square" alt="Last Updated" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ## 🎯 Top Kubernetes Observability Ecosystem
@@ -34,6 +35,8 @@ The **Kubernetes Observability market** is estimated at **$3.2B–$4.5B ARR (202
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
+- [Support](#support)
+- [Star History](#star-history)
 
 ---
 
@@ -100,6 +103,27 @@ Star the repo ⭐ if you find it useful!
 - **Komodor cost scales with agent execution, not infrastructure size**: Platform fee plus **actual AI token usage**—dynamic environments don't move price on their own; what drives cost is how much agents actually run.
 - **Groundcover requires Linux**: eBPF sensor can only be deployed on Kubernetes clusters running on Linux.
 - **Cast AI CAST RADAR free below 250 vCPUs**: Team at **$499/month** for 400–900 vCPUs; Scale at **$699/month** for 900–1,500 vCPUs—unlimited clusters on every plan.
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your team or on social media
+- 🤝 **Contributing** by adding missing tools or updating entries
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and maintained for the community. Thank you! 🙏
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Kubernetes-Observability&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Kubernetes-Observability&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Kubernetes-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Kubernetes-Observability&type=date&legend=top-left)
 
 ---
 
