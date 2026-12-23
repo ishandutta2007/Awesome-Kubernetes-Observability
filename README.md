@@ -60,7 +60,7 @@ The **Kubernetes Observability market** is estimated at **$3.2B–$4.5B ARR (202
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[opencost/opencost](https://github.com/opencost/opencost)** | <a href="https://github.com/opencost/opencost/stargazers"><img src="https://img.shields.io/github/stars/opencost/opencost?style=social&color=white" alt="Stars" /></a> | **Open-source Kubernetes cost monitoring** (CNCF Sandbox)—real-time cost allocation, Kubecost's engine. Foundations tier: always free, unlimited clusters up to 250 cores, 15-day retention, unlimited users, CSP bill reconciliation, optimization insights. Best for: teams wanting raw cost allocation engine without Kubecost's UI/paid tiers. |
 | **[robusta-dev/holmesgpt](https://github.com/robusta-dev/holmesgpt)** | <a href="https://github.com/robusta-dev/holmesgpt/stargazers"><img src="https://img.shields.io/github/stars/robusta-dev/holmesgpt?style=social&color=white" alt="Stars" /></a> | **CNCF Sandbox SRE agent**—open-source AI for investigating production incidents, read-only by design (respects RBAC). Integrations: Prometheus, Grafana, Datadog, K8s, Loki, Elasticsearch, AWS/Azure/GCP, Kafka, MongoDB Atlas, New Relic, Sentry, Splunk, any REST API. Bidirectional alerts: fetch from AlertManager/PagerDuty/OpsGenie/Jira, write findings back. Any LLM: OpenAI, Anthropic, Azure, Bedrock, Gemini. Operator mode: scheduled investigations as K8s operator. Best for: teams wanting open-source AI SRE agent for K8s incident investigation. |
@@ -76,8 +76,8 @@ The **Kubernetes Observability market** is estimated at **$3.2B–$4.5B ARR (202
 | **[grafana/loki](https://github.com/grafana/loki)** | <a href="https://github.com/grafana/loki/stargazers"><img src="https://img.shields.io/github/stars/grafana/loki?style=social&color=white" alt="Stars" /></a> | **CNCF Graduated log aggregation**—Prometheus-inspired labels, object storage, Grafana-native. Best for: teams wanting lightweight, cost-effective log storage alongside Prometheus metrics. |
 | **[open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector)** | <a href="https://github.com/open-telemetry/opentelemetry-collector/stargazers"><img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white" alt="Stars" /></a> | **CNCF Graduated telemetry pipeline**—vendor-neutral receive/process/export for traces, metrics, logs. K8s DaemonSet/Deployment/Operator. Best for: teams standardizing on OTel for observability data collection. |
 
-> **Sorting**: Table sorted by **GitHub Stars (descending)** — most popular first.  
-> **Badge**: Each star badge links to the project's stargazers page. Style: `social`, Color: `white`.
+> **Sorting**: Table sorted by **GitHub_Stars (descending)** — most popular first.  
+> **Badge**: Each Stars_Badge links to the project's stargazers page. Style: `social`, Color: `white`.
 
 ---
 
